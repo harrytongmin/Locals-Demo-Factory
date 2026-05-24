@@ -55,3 +55,9 @@ npm run scenarios:validate
 ## Local Credentials
 
 Feishu credentials have been copied locally into `.env.feishu-xhs` from `GEOFlow-XHS`. This file is ignored by Git. See `docs/INTEGRATIONS.md` before creating Feishu tables or uploading server assets.
+
+## Planning Docs
+
+- `docs/PROJECT_MEMORY.md`: durable project decisions and current baseline.
+- `docs/ROADMAP.md`: phased implementation plan.
+- `docs/TASKS.md`: executable checklist for the next work sessions.

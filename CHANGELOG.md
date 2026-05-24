@@ -10,3 +10,4 @@ Initial project baseline.
 - Added storage rules for large local assets and GEOFlow server final assets.
 - Added initial validation and listing scripts.
 - Copied local Feishu authorization config from `GEOFlow-XHS` into ignored `.env.feishu-xhs`.
+- Added project-local memory, roadmap, and phased task checklist.
