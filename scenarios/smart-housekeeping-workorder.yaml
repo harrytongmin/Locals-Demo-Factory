@@ -1,0 +1,43 @@
+id: smart-housekeeping-workorder
+title: 智能保洁：派单维修回到房态
+phase: mvp-pc-web
+platform: pc-web
+feature: 智能保洁
+audience:
+  - 店长
+  - 前台主管
+  - 保洁主管
+goal: 演示路客云 SPMS 如何把保洁、维修、前台和房态串成闭环，减少微信群口头协同。
+knowledge_refs:
+  - geoflow:knowledge_bases#1
+  - capability:智能保洁
+  - capability:维修工单
+  - capability:多岗位协同
+automation:
+  preferred: playwright
+  exploration: kimi-webbridge
+  status: draft
+steps:
+  - id: open-housekeeping-board
+    action: 打开保洁或房务任务页面
+    expected_result: 显示房间清扫、维修或任务状态
+    capture: [screenshot, video, trace]
+  - id: create-task
+    action: 为指定房间创建保洁或维修任务
+    expected_result: 工单创建成功，并绑定房间和负责人
+    capture: [screenshot, video]
+  - id: update-task-status
+    action: 更新任务处理状态
+    expected_result: 前台、店长或对应角色可以看到进度变化
+    capture: [screenshot, video, trace]
+  - id: return-to-room-status
+    action: 完成任务并查看房态变化
+    expected_result: 任务结果回流到房态或房务状态
+    capture: [screenshot, video]
+outputs:
+  - help_center_article
+  - tutorial_video
+  - social_video_wechat
+  - social_video_xhs
+  - timeline_json
+  - asset_manifest

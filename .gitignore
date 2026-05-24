@@ -1,0 +1,31 @@
+.DS_Store
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+!.env.feishu.example
+!.env.openai.example
+*.log
+tmp/
+out/
+
+# Large generated assets stay local or move to the GEOFlow server.
+local-assets/
+outputs/
+
+# Automation artifacts can be regenerated.
+test-results/
+playwright-report/
+*.webm
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.zip
+*.trace
+trace.zip
+
+__pycache__/
+*.pyc

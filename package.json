@@ -1,0 +1,15 @@
+{
+  "name": "locals-spms-demo-factory",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Scenario-driven demo, help-center, and video production pipeline for Locals SPMS.",
+  "scripts": {
+    "scenarios:list": "node scripts/list-scenarios.mjs",
+    "scenarios:validate": "node scripts/validate-scenarios.mjs",
+    "assets:manifest": "node scripts/build-asset-manifest.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

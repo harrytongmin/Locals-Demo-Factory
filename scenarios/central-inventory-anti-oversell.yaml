@@ -1,0 +1,42 @@
+id: central-inventory-anti-oversell
+title: 中央房态：多渠道先防超卖
+phase: mvp-pc-web
+platform: pc-web
+feature: 中央房态
+audience:
+  - 酒店老板
+  - 酒店运营
+  - 前台主管
+goal: 演示路客云 SPMS 如何把 OTA、社媒、私域、小程序和前台的房态统一到中央房态，降低超卖和错卖风险。
+knowledge_refs:
+  - geoflow:knowledge_bases#1
+  - capability:中央房态
+  - capability:23+渠道直连
+automation:
+  preferred: playwright
+  exploration: kimi-webbridge
+  status: draft
+steps:
+  - id: open-inventory-calendar
+    action: 打开房态或房态日历页面
+    expected_result: 展示指定门店和日期范围的房态视图
+    capture: [screenshot, video, trace]
+  - id: inspect-channel-inventory
+    action: 查看同一房型在多个渠道的库存状态
+    expected_result: 能看到渠道库存与中央房态的关系
+    capture: [screenshot, video]
+  - id: update-room-status
+    action: 修改一个房间或房型的可售状态
+    expected_result: 中央房态更新，并准备同步到关联渠道
+    capture: [screenshot, video, trace]
+  - id: verify-sync
+    action: 检查渠道同步或同步状态提示
+    expected_result: 显示同步完成、待同步或异常提示
+    capture: [screenshot, video]
+outputs:
+  - help_center_article
+  - tutorial_video
+  - social_video_wechat
+  - social_video_xhs
+  - timeline_json
+  - asset_manifest

@@ -1,0 +1,44 @@
+id: central-price-ota-sync
+title: 中央房价：改价并同步 OTA
+phase: mvp-pc-web
+platform: pc-web
+feature: 中央房价
+audience:
+  - 酒店老板
+  - 收益经理
+  - 酒店运营
+goal: 演示路客云 SPMS 如何在中央房价中修改指定日期价格，并同步到 OTA 渠道，减少多后台重复改价。
+knowledge_refs:
+  - geoflow:knowledge_bases#1
+  - capability:中央房价
+  - capability:智能调价
+  - capability:实际卖价
+automation:
+  preferred: playwright
+  exploration: kimi-webbridge
+  status: draft
+steps:
+  - id: open-price-calendar
+    action: 打开房价日历或中央房价页面
+    expected_result: 展示房型、日期和价格矩阵
+    capture: [screenshot, video, trace]
+  - id: select-date-range
+    action: 选择周末或节假日日期范围
+    expected_result: 日期范围被选中，价格编辑入口可用
+    capture: [screenshot, video]
+  - id: edit-central-price
+    action: 修改中央房价或渠道价态
+    expected_result: 价格保存成功，并显示待同步渠道
+    capture: [screenshot, video, trace]
+  - id: verify-ota-sync
+    action: 查看 OTA 渠道同步状态或实际卖价
+    expected_result: 渠道价格状态可见，异常时有提示
+    capture: [screenshot, video]
+outputs:
+  - help_center_article
+  - tutorial_video
+  - social_video_wechat
+  - social_video_xhs
+  - social_video_douyin
+  - timeline_json
+  - asset_manifest
